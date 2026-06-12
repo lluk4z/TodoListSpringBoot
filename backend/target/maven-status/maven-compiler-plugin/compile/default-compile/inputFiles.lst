@@ -1,0 +1,10 @@
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/service/TodoService.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/config/WebConfig.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/TodoApplication.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/exception/TodoNotFoundException.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/exception/GlobalExceptionHandler.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/dto/TodoResponse.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/dto/TodoRequest.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/repository/TodoRepository.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/model/Todo.java
+/home/me/springboot-estudo/backend/src/main/java/com/estudos/todo/controller/TodoController.java

@@ -1,0 +1,12 @@
+com/estudos/todo/dto/TodoRequest.class
+com/estudos/todo/repository/TodoRepository.class
+com/estudos/todo/dto/TodoResponse.class
+com/estudos/todo/model/Todo$TodoBuilder.class
+com/estudos/todo/TodoApplication.class
+com/estudos/todo/model/Todo.class
+com/estudos/todo/dto/TodoResponse$TodoResponseBuilder.class
+com/estudos/todo/exception/TodoNotFoundException.class
+com/estudos/todo/exception/GlobalExceptionHandler.class
+com/estudos/todo/config/WebConfig.class
+com/estudos/todo/controller/TodoController.class
+com/estudos/todo/service/TodoService.class
